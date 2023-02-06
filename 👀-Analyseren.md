@@ -1,0 +1,1 @@
+In de analysefase inventariseer ik wat er nodig is om een taak uit te voeren en formuleer ik uitgangspunten voor mijn ontwerp. Voordat ik aan deze leertaak kan beginnen, moet ik mijn ontwikkelomgeving inrichten door Node te installeren.
